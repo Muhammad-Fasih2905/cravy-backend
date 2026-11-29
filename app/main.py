@@ -1,4 +1,4 @@
-import utils.clients
+import utils.net
 import logging
 
 from fastapi import FastAPI
