@@ -1,3 +1,4 @@
+import utils.clients
 import logging
 
 from fastapi import FastAPI
